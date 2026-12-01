@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(\\.env|\\.env\\..*|AI_LOG\\.md|ASSUMPTIONS\\.md|ARCHITECTURE\\.md)$">
+  Require all denied
+</FilesMatch>
